@@ -1,0 +1,58 @@
+﻿.plan-name {
+    font-size: 24pt !important;
+}
+
+.card-title {
+    color: #0097a7 !important;
+    font-family: 'DM Serif Display', serif !important;
+    font-weight: 400 !important;
+}
+
+.bg-transparent {
+    background-color: transparent !important;
+}
+
+.carousel-testimonios {
+    padding: 0 0 0 64px !important;
+}
+
+.contact-form-section .carousel-card-form input[type=email] {
+    width: 100%;
+    margin: 0 0 35px;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid var(--e-global-color-secondary);
+    padding-bottom: 26px;
+    outline: none;
+}
+
+.contact-form-section .carousel-card-form textarea {
+    width: 100%;
+    margin: 0 0 35px;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid var(--e-global-color-secondary);
+    padding-bottom: 26px;
+    outline: none;
+}
+
+@media screen and (max-width: 575px) {
+    .contact-form-section .carousel-card-form .popup-btn .btn-contacto {
+        padding: 11px 30px 11px 30px;
+    }
+}
+
+.contact-form-section .carousel-card-form .popup-btn .btn-contacto {
+    color: var(--e-global-color-white);
+    font-weight: bold;
+    background: var(--e-global-color-accent);
+    border-radius: 28px;
+    padding: 14px 43px 14px 43px;
+    font-size: 14px;
+    line-height: 16px;
+    display: inline-block;
+    transition: all 0.3s ease-out;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 1px solid var(--e-global-color-accent);
+}
