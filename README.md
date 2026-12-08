@@ -31,13 +31,17 @@ Everything else (text, layout, styles, the YouTube embed, social and WhatsApp li
 python3 -m http.server 8000
 ```
 
-Then open http://127.0.0.1:8000/. Opening the HTML files directly with `file://` doesn't work, because the links start from the site root (`/img/...`).
+Then open http://127.0.0.1:8000/.
 
 ## Deploy
 
-The site must be served at the domain root (`seniorscali.co`). Links start with `/`, so a sub-path such as `user.github.io/repo/` breaks them.
+Every internal link is relative (`../../img/logo-web.png`, `../nosotros/`), so the site works both at a domain root (`seniorscali.co`) and under a sub-path (`codelab-institute.github.io/seniorscali-web/`).
 
-- **GitHub Pages:** push this folder to a repo. Under Settings → Pages, choose "Deploy from a branch", then `main` and `/ (root)`. Set the custom domain to `seniorscali.co`, then point the DNS at GitHub Pages by following GitHub's custom-domain docs.
+- **GitHub Pages:** live at https://codelab-institute.github.io/seniorscali-web/ (Settings → Pages: "Deploy from a branch", `main`, `/ (root)`). To serve it as `seniorscali.co`, set the custom domain there, then point the DNS at GitHub Pages:
+  - A records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - CNAME for `www` → `codelab-institute.github.io`
+
+  Changing the DNS is the cutover: visitors stop reaching the old CMS site.
 - **Netlify:** publish directory `.`, no build command. Add `seniorscali.co` as the custom domain.
 
 Both hosts answer `/site/nosotros` with a 301 redirect to `/site/nosotros/`. Google follows that redirect and moves the page to the new URL.
@@ -53,7 +57,8 @@ python3 -I scripts/mirror.py /tmp/out # or into another folder
 
 - It only uses Python's standard library.
 - It crawls from `/site/inicio` and follows internal links. It downloads every same-site asset, plus any CSS references (fonts, backgrounds) and the CMS-hosted images.
-- It strips Matomo and replaces the contact form, then checks that every local link resolves. It exits with status 1 if a link is broken that isn't also broken on the live site.
+- It strips Matomo, replaces the contact form and writes every internal link as a relative path.
+- It then checks that every internal link is relative, stays inside the site and resolves. It exits with status 1 if a link fails that check, unless the link is also broken on the live site.
 - The live server drops connections often, so the script pauses between requests and retries. A full run takes several minutes.
 - **It overwrites the pages**, so any hand edits to `site/**/index.html` are lost. Once the site is maintained by hand, stop using the script.
 

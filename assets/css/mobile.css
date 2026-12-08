@@ -3245,7 +3245,7 @@ h2 {
 }
 .login-form {
   min-height: 100vh;
-  background-image: url(/assets/images/coming-soon-img.jpg);
+  background-image: url(../images/coming-soon-img.jpg);
   background-size: cover;
   background-position: right;
   background-repeat: no-repeat;

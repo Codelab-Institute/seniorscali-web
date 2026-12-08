@@ -206,7 +206,7 @@ a {
 
 /* header-banner-section */
 .home-header-section {
-  background: url('/assets/images/banner-img.jpg');
+  background: url('../images/banner-img.jpg');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1106,7 +1106,7 @@ a {
 }
 
 .home-header-section2 {
-  background: url(/assets/images/banner2-img.jpg) !important;
+  background: url(../images/banner2-img.jpg) !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1815,7 +1815,7 @@ a {
 }
 
 .footer-img-section {
-  background: url(/assets/images/footer-img-section.png);
+  background: url(../images/footer-img-section.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1933,7 +1933,7 @@ a {
 }
 
 .home-header-section1 {
-  background: url(/assets/images/banner1-img.jpg) !important;
+  background: url(../images/banner1-img.jpg) !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -2303,7 +2303,7 @@ a {
 
 /* footer-index */
 .footer-index-img {
-  background: url(/assets/images/footer-index-img.jpg);
+  background: url(../images/footer-index-img.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -2351,7 +2351,7 @@ a {
 
 /* 404pag */
 .banner-container-404 {
-  background: url(/assets/images/404-background.jpg);
+  background: url(../images/404-background.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: inherit;
@@ -2454,7 +2454,7 @@ a {
 }
 
 .sub-header-section {
-  background: url("/img/bg-nosotros.jpg") !important;
+  background: url("../../img/bg-nosotros.jpg") !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -2628,7 +2628,7 @@ a {
 
 /* comming-soon */
 .banner-container-comming-soon {
-  background: url(/assets/images/coming-soon-img.jpg);
+  background: url(../images/coming-soon-img.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: right;
@@ -2776,7 +2776,7 @@ a {
 
 /* contact-us-header */
 .contact-us-header {
-  background: url(/assets/images/contact-header.jpg) !important;
+  background: url(../images/contact-header.jpg) !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -2903,7 +2903,7 @@ a {
 
 /* Faq */
 .faq-header {
-  background: url(/assets/images/faq-header.jpg) !important;
+  background: url(../images/faq-header.jpg) !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -2986,7 +2986,7 @@ a {
 }
 
 .faq-form-section .carousel-card-form {
-  background: url(/assets/images/faq-section-img2.jpg) !important;
+  background: url(../images/faq-section-img2.jpg) !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -3424,7 +3424,7 @@ textarea {
 
 .login-form {
   min-height: 100vh;
-  background-image: url('/assets/images/coming-soon-img.jpg');
+  background-image: url('../images/coming-soon-img.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
